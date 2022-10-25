@@ -19,6 +19,8 @@ import urllib.parse
 import chalice
 import chalicelib.covid_data
 
+import utils.transport
+import utils.session
 app = chalice.Chalice(app_name='fictional-covid')
 app.debug = True  # Set this to False for production use.
 
